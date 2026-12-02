@@ -1,0 +1,11 @@
+# 音源・フォント（再配布不可のため公開しない）
+*.mp3
+*.wav
+*.ogg
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# Mac
+.DS_Store
