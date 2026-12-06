@@ -1,7 +1,7 @@
-# Ghost House 👻
+# 📕👻Ghost House👻🍎
 
 Three.js で作った、小さなお化け屋敷の 3D 作品です。
-家は Blockbench、おばけ・本・小物は Blender、木・地面・幹のテクスチャは手描きで制作しました。
+家は BlockbenchとBlender、おばけ・本・小物は Blender、木・地面・幹のテクスチャは手描きで制作しました。
 
 ## このリポジトリに含まれないもの
 
